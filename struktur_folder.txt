@@ -1,0 +1,37 @@
+TUGAS_PORTOFOLIO/
+|-- Backend/
+|   |-- admin/
+|   |   |-- dashboard.py
+|   |   |-- experience.py
+|   |   |-- login.py
+|   |   |-- profiles.py
+|   |   |-- projects.py
+|   |   |-- skills.py
+|   |   `-- upload.py
+|   `-- utama/
+|       `-- utama.py
+|-- Frontend/
+|   |-- admin/
+|   |   |-- css/
+|   |   |-- js/
+|   |   |-- base.html
+|   |   |-- dashboard.html
+|   |   |-- experience.html
+|   |   |-- login.html
+|   |   |-- profiles.html
+|   |   |-- projects.html
+|   |   `-- skills.html
+|   `-- utama/
+|       |-- css/style.css
+|       `-- js/script.js
+|-- .env.example
+|-- .gitignore
+|-- app.py
+|-- config.py
+|-- database.sql
+|-- favicon.ico
+|-- index.html
+|-- model.py
+|-- README.md
+|-- requirements.txt
+`-- struktur_folder.txt

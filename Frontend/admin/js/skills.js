@@ -1,0 +1,1 @@
+// Skill menggunakan admin.js.
